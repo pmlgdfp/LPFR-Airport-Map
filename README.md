@@ -6,14 +6,24 @@ The ground of Faro airport for the Ground Radar.
 
 ![LPFR Airport Map](images/airport-overview.png)
 
+## Install and use, in short
+
+1. Close EuroScope.
+2. Open [`LPFR-Airport-Map-Setup.exe`](download/LPFR-Airport-Map-Setup.exe?raw=true) and choose the folder of your LPPC package. It keeps a copy of the existing files.
+3. Open EuroScope with the Ground Radar screen.
+4. Open the **Ground Radar display** screen of Faro.
+
+## Introduction
+
 ### What it is
 
-**LPFR Airport Map** draws Faro airport in the Ground Radar plug-in, with the runway, the taxiways, the holding lines, the stands and the tower.
+**LPFR Airport Map** draws Faro airport in the Ground Radar plug-in, with the runway, the taxiways and their names, the holding lines, the stands, the breakaway points, the service roads and the tower.
 
 ### What it is for
 
 - See the runway, the stands and the aircraft on the ground.
 - Assign stands with the right number.
+- Tell the pilot at which breakaway point the push ends.
 
 ### What you need
 
@@ -54,6 +64,15 @@ Put back the copy of the three files.
 ### The apron and the stands
 
 ![The apron and the stands](images/airport-apron-numbered.png)
+
+| No. | What it is |
+|---|---|
+| **1** | **Breakaway points**: the circles with a number, from 1 to 18, where the push ends. They grow with the zoom. |
+| **2** | Stand number. |
+| **3** | Name of the taxiway. |
+| **4** | Taxiway closed by NOTAM, in red. |
+| **5** | Intermediate holding point, in orange. |
+| **6** | Service road. |
 
 ## Step by step
 

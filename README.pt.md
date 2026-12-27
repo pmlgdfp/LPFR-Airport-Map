@@ -6,14 +6,24 @@ O chão do aeroporto de Faro para o Ground Radar.
 
 ![LPFR Airport Map](images/airport-overview.png)
 
+## Instalar e usar, em resumo
+
+1. Fecha o EuroScope.
+2. Abre [`LPFR-Airport-Map-Setup.exe`](download/LPFR-Airport-Map-Setup.exe?raw=true) e escolhe a pasta do teu pacote LPPC. Ele guarda uma cópia dos ficheiros que lá estão.
+3. Abre o EuroScope com o ecrã do Ground Radar.
+4. Abre o ecrã **Ground Radar display** de Faro.
+
+## Introdução
+
 ### O que é
 
-O **LPFR Airport Map** desenha o aeroporto de Faro no plugin Ground Radar, com a pista, os caminhos, as linhas de espera, as stands e a torre.
+O **LPFR Airport Map** desenha o aeroporto de Faro no plugin Ground Radar, com a pista, os caminhos e os nomes deles, as linhas de espera, as stands, os breakaway points, as estradas de serviço e a torre.
 
 ### Para que serve
 
 - Ver a pista, as stands e os aviões no chão.
 - Dar stands com o número certo.
+- Dizer ao piloto em que breakaway point acaba o push.
 
 ### O que é preciso
 
@@ -54,6 +64,15 @@ Volta a pôr a cópia dos três ficheiros.
 ### A placa e as stands
 
 ![A placa e as stands](images/airport-apron-numbered.png)
+
+| N.º | O que é |
+|---|---|
+| **1** | **Breakaway points**: os círculos com número, de 1 a 18, onde acaba o push. Crescem com o zoom. |
+| **2** | Número da stand. |
+| **3** | Nome do caminho de circulação. |
+| **4** | Caminho fechado por NOTAM, a vermelho. |
+| **5** | Ponto de espera intermédio, a laranja. |
+| **6** | Estrada de serviço. |
 
 ## Passo a passo
 
