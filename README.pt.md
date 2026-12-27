@@ -1,0 +1,82 @@
+# LPFR Airport Map
+
+O chão do aeroporto de Faro para o Ground Radar.
+
+[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/LPFR-Airport-Map-Manual-PT.pdf)
+
+![LPFR Airport Map](images/airport-overview.png)
+
+### O que é
+
+O **LPFR Airport Map** desenha o aeroporto de Faro no plugin Ground Radar, com a pista, os caminhos, as linhas de espera, as stands e a torre.
+
+### Para que serve
+
+- Ver a pista, as stands e os aviões no chão.
+- Dar stands com o número certo.
+
+### O que é preciso
+
+- O EuroScope 3.2 (Windows) com o pacote da tua vACC a funcionar.
+
+## Instalar
+
+### O que há para descarregar
+
+Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+
+| Ficheiro | Para que serve |
+|---|---|
+| [`LPFR-Airport-Map-Setup.exe`](download/LPFR-Airport-Map-Setup.exe?raw=true) | Instalador. É a maneira mais fácil. |
+| [`LPFR-Airport-Map.zip`](download/LPFR-Airport-Map.zip?raw=true) | Tudo numa pasta, com este manual e as licenças. |
+| [`GRpluginMaps.txt`](download/GRpluginMaps.txt?raw=true) | O desenho do chão. |
+| [`GRpluginStands.txt`](download/GRpluginStands.txt?raw=true) | As stands e os tamanhos de avião de cada uma. |
+| [`GRpluginSymbols.txt`](download/GRpluginSymbols.txt?raw=true) | Os símbolos. |
+| [`Faro-Ground.exe`](download/Faro-Ground.exe?raw=true) | Põe as cores e as marcas do chão de Faro numa cópia do teu sector. |
+
+### Passo a passo
+
+1. Fecha o EuroScope.
+2. Abre **LPFR-Airport-Map-Setup.exe** e escolhe a pasta do teu pacote LPPC. Ele guarda uma cópia dos ficheiros que lá estão.
+3. À mão: guarda tu uma cópia e põe os três ficheiros em `Plugins\GroundRadar`. Depois extrai o zip e abre **Faro-Ground.exe**.
+4. Abre o EuroScope com o ecrã do Ground Radar.
+
+### Tirar
+
+Volta a pôr a cópia dos três ficheiros.
+
+## No radar
+
+### O aeroporto todo
+
+![O aeroporto todo](images/airport-overview-numbered.png)
+
+### A placa e as stands
+
+![A placa e as stands](images/airport-apron-numbered.png)
+
+## Passo a passo
+
+### Usar
+
+1. Abre o ecrã **Ground Radar display** de Faro.
+2. A roda do rato faz zoom e a roda carregada arrasta o mapa.
+
+> [!NOTE]
+> Quando a vACC atualizar o pacote, estes ficheiros podem ser trocados pelos dela. Instala outra vez.
+
+## Se algo correr mal
+
+| Problema | O que fazer |
+|---|---|
+| O Windows não deixa abrir o ficheiro. | Botão direito no ficheiro > **Propriedades** > visto em **Desbloquear** > **OK**. |
+
+Se nada disto resolver, abre um **Issue** na página do projeto (https://github.com/pmlgdfp/LPFR-Airport-Map/issues).
+
+## Código
+
+Os ficheiros estão em [`Plugins/GroundRadar`](Plugins/GroundRadar). O **Faro-Ground.exe** ([`src/kit.cpp`](src/kit.cpp)) lê o sector mais recente da pasta do EuroScope e grava uma cópia, `LPPC\LPFR_Ground.sct`, com as cores e as marcas de Faro. O sector original não é mexido.
+
+## Licença
+
+GPL-3.0: [LICENSE](LICENSE). O trabalho de outras pessoas está em [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). Só para simulação de voo.
