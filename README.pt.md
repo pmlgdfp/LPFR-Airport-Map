@@ -38,12 +38,11 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`LPFR-Airport-Map-Quick.exe`](download/LPFR-Airport-Map-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope e instala, sem perguntar nada. |
+| [`LPFR-Airport-Map-Quick.exe`](download/LPFR-Airport-Map-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
 | [`LPFR-Airport-Map-Setup.exe`](download/LPFR-Airport-Map-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
 | [`LPFR-Airport-Map.zip`](download/LPFR-Airport-Map.zip?raw=true) | Tudo numa pasta, com este manual e as licenças. |
 | [`GRpluginMaps.txt`](download/GRpluginMaps.txt?raw=true) | O desenho do chão. |
 | [`GRpluginStands.txt`](download/GRpluginStands.txt?raw=true) | As stands e os tamanhos de avião de cada uma. |
-| [`GRpluginSymbols.txt`](download/GRpluginSymbols.txt?raw=true) | Os símbolos. |
 | [`Faro-Ground.exe`](download/Faro-Ground.exe?raw=true) | Põe as cores e as marcas do chão de Faro numa cópia do teu sector. |
 
 ### Rápido
@@ -52,16 +51,19 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 2. Dá dois cliques em **LPFR-Airport-Map-Quick.exe** e aceita o pedido de permissão do Windows. Se o Windows disser «O Windows protegeu o PC», clica em **Mais informações** e depois em **Executar mesmo assim**: o programa não tem uma assinatura paga.
 3. Quando disser **Feito**, abre o EuroScope.
 
+> [!TIP]
+> Para tirar, abre outra vez o **LPFR-Airport-Map-Quick.exe** e responde **Sim**. Se a vACC mandar um pacote novo e a ferramenta deixar de aparecer, abre-o também: volta a ligá-la.
+
 ### Normal e à mão
 
 1. Fecha o EuroScope.
-2. Abre **LPFR-Airport-Map-Setup.exe** e escolhe a pasta do teu pacote LPPC. Ele guarda uma cópia dos ficheiros que lá estão.
-3. À mão: guarda tu uma cópia e põe os três ficheiros em `Plugins\GroundRadar`. Depois extrai o zip e abre **Faro-Ground.exe**.
+2. Abre **LPFR-Airport-Map-Setup.exe** e escolhe a pasta do teu pacote LPPC. Ele guarda uma cópia dos ficheiros que lá estão, com `.before` no fim do nome.
+3. À mão: guarda tu uma cópia e põe **GRpluginMaps.txt** e **GRpluginStands.txt** em `Plugins\GroundRadar`. Extrai o zip e abre **Faro-Ground.exe**. Por fim, escreve `Maps_URL=.\GRpluginMaps.txt` no princípio de `GRpluginSettingsLocal.txt`, na mesma pasta: sem esta linha, o Ground Radar vai buscar o mapa da vACC à internet.
 4. Abre o EuroScope com o ecrã do Ground Radar.
 
 ### Tirar
 
-Volta a pôr a cópia dos três ficheiros.
+Abre outra vez o **LPFR-Airport-Map-Quick.exe** e responde **Sim**: volta o mapa de antes.
 
 ## No radar
 

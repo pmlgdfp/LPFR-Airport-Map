@@ -1,0 +1,8 @@
+block LPFR-AIRPORT-MAP
+only LPPC
+file GRplugin.dll GRpluginMaps.txt
+file GRplugin.dll GRpluginStands.txt
+lines GRplugin.dll GRpluginSettingsLocal.txt
+Maps_URL=.\GRpluginMaps.txt
+end
+made LPFR_Ground.sct
