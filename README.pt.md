@@ -2,13 +2,15 @@
 
 O chão do aeroporto de Faro para o Ground Radar.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/LPFR-Airport-Map-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/LPFR-Airport-Map/releases/latest) · [Manual em PDF](manual/LPFR-Airport-Map-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/LPFR-Airport-Map/total?label=downloads)
 
 ![LPFR Airport Map](images/airport-overview.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`LPFR-Airport-Map-Quick.exe`](download/LPFR-Airport-Map-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`LPFR-Airport-Map-Quick.exe`](https://github.com/pmlgdfp/LPFR-Airport-Map/releases/latest/download/LPFR-Airport-Map-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope.
 3. Abre o ecrã **Ground Radar display** de Faro.
 
@@ -34,16 +36,16 @@ O **LPFR Airport Map** desenha o aeroporto de Faro no plugin Ground Radar, com a
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/LPFR-Airport-Map/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`LPFR-Airport-Map-Quick.exe`](download/LPFR-Airport-Map-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`LPFR-Airport-Map-Setup.exe`](download/LPFR-Airport-Map-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`LPFR-Airport-Map.zip`](download/LPFR-Airport-Map.zip?raw=true) | Tudo numa pasta, com este manual e as licenças. |
-| [`GRpluginMaps.txt`](download/GRpluginMaps.txt?raw=true) | O desenho do chão. |
-| [`GRpluginStands.txt`](download/GRpluginStands.txt?raw=true) | As stands e os tamanhos de avião de cada uma. |
-| [`Faro-Ground.exe`](download/Faro-Ground.exe?raw=true) | Põe as cores e as marcas do chão de Faro numa cópia do teu sector. |
+| [`LPFR-Airport-Map-Quick.exe`](https://github.com/pmlgdfp/LPFR-Airport-Map/releases/latest/download/LPFR-Airport-Map-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`LPFR-Airport-Map-Setup.exe`](https://github.com/pmlgdfp/LPFR-Airport-Map/releases/latest/download/LPFR-Airport-Map-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`LPFR-Airport-Map.zip`](https://github.com/pmlgdfp/LPFR-Airport-Map/releases/latest/download/LPFR-Airport-Map.zip) | Tudo numa pasta, com este manual e as licenças. |
+| [`GRpluginMaps.txt`](https://github.com/pmlgdfp/LPFR-Airport-Map/releases/latest/download/GRpluginMaps.txt) | O desenho do chão. |
+| [`GRpluginStands.txt`](https://github.com/pmlgdfp/LPFR-Airport-Map/releases/latest/download/GRpluginStands.txt) | As stands e os tamanhos de avião de cada uma. |
+| [`Faro-Ground.exe`](https://github.com/pmlgdfp/LPFR-Airport-Map/releases/latest/download/Faro-Ground.exe) | Põe as cores e as marcas do chão de Faro numa cópia do teu sector. |
 
 ### Rápido
 
