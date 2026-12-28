@@ -8,10 +8,11 @@ The ground of Faro airport for the Ground Radar.
 
 ## Install and use, in short
 
-1. Close EuroScope.
-2. Open [`LPFR-Airport-Map-Setup.exe`](download/LPFR-Airport-Map-Setup.exe?raw=true) and choose the folder of your LPPC package. It keeps a copy of the existing files.
-3. Open EuroScope with the Ground Radar screen.
-4. Open the **Ground Radar display** screen of Faro.
+1. Download [`LPFR-Airport-Map-Quick.exe`](download/LPFR-Airport-Map-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+2. Open EuroScope.
+3. Open the **Ground Radar display** screen of Faro.
+
+There is also the normal installer, the `.zip` and the single files: see [Installation](#installation).
 
 ## Introduction
 
@@ -37,14 +38,21 @@ Everything is on the project page, in the folder [`download`](download). Choose 
 
 | File | What it is for |
 |---|---|
-| [`LPFR-Airport-Map-Setup.exe`](download/LPFR-Airport-Map-Setup.exe?raw=true) | Installer. This is the easiest way. |
+| [`LPFR-Airport-Map-Quick.exe`](download/LPFR-Airport-Map-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope and installs, with no questions. |
+| [`LPFR-Airport-Map-Setup.exe`](download/LPFR-Airport-Map-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
 | [`LPFR-Airport-Map.zip`](download/LPFR-Airport-Map.zip?raw=true) | Everything in a folder, with this manual and the licences. |
 | [`GRpluginMaps.txt`](download/GRpluginMaps.txt?raw=true) | The drawing of the ground. |
 | [`GRpluginStands.txt`](download/GRpluginStands.txt?raw=true) | The stands and the aircraft sizes of each one. |
 | [`GRpluginSymbols.txt`](download/GRpluginSymbols.txt?raw=true) | The symbols. |
 | [`Faro-Ground.exe`](download/Faro-Ground.exe?raw=true) | Puts the colours and the markings of the ground of Faro in a copy of your sector file. |
 
-### Step by step
+### The quick way
+
+1. Close EuroScope.
+2. Double-click **LPFR-Airport-Map-Quick.exe** and accept the permission request of Windows. If Windows says “Windows protected your PC”, click **More info** and then **Run anyway**: the program does not have a paid signature.
+3. When it says **Done**, open EuroScope.
+
+### The normal way and by hand
 
 1. Close EuroScope.
 2. Open **LPFR-Airport-Map-Setup.exe** and choose the folder of your LPPC package. It keeps a copy of the existing files.
@@ -95,6 +103,8 @@ If none of this helps, open an **Issue** on the project page (https://github.com
 ## Source code
 
 The files are in [`Plugins/GroundRadar`](Plugins/GroundRadar). **Faro-Ground.exe** ([`src/kit.cpp`](src/kit.cpp)) reads the newest sector file of the EuroScope folder and writes a copy, `LPPC\LPFR_Ground.sct`, with the colours and the markings of Faro. The original sector file is not changed.
+
+The installers are in [`installer`](installer) (NSIS). [`plugon.cpp`](installer/plugon.cpp) is what switches the plug-ins on in the EuroScope profiles.
 
 ## Licence
 
